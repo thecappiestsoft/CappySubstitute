@@ -1,0 +1,4 @@
+/* node tools/ogladanie.js – zrzuty ekranów do tools/out */
+'use strict';
+const path = require('path'), fs = require('fs'); process.env.SHOTS = process.env.SHOTS || path.join(__dirname, 'out'); fs.mkdirSync(process.env.SHOTS, { recursive: true }); const T = require('./chrome.js');
+(async () => { const b = await T.browser(); try { const p = await b.tab(b.base); await p.shot('1-start', 1280, 800); await p.shot('1-320', 320, 640); await p.shot('1-700', 700, 700); await p.ev('ZAS.przyklad()'); await p.shot('2-dzis', 1280, 1100); await p.shot('2-tel', 375, 1300); await p.ev("ZAS.idz('klasy')"); await p.shot('3-klasy', 1280, 600); await p.ev("ZAS.idz('tecz',ZAS.tecz().id)"); await p.shot('4-tecz', 1280, 1100); await p.ev("ZAS.idz('zad')"); await p.shot('5-zad', 1280, 900); } catch (e) { console.log(e); } finally { await b.close(); } })();
