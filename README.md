@@ -1,5 +1,7 @@
 # CappySubstitute – teczka na zastępstwo
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappySubstitute na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappysubstitute/)
+
 **Aplikacja: https://app.cappysoft.pl/CappySubstitute/**
 
 Narzędzie dla nauczyciela. Raz przygotowujesz teczkę klasy, a w dniu nieobecności dopisujesz dwa zdania i masz gotową kartkę dla osoby na zastępstwie.
