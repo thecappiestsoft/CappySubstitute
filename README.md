@@ -1,6 +1,6 @@
-# KapiSubstitute – teczka na zastępstwo
+# CappySubstitute – teczka na zastępstwo
 
-**Aplikacja: https://app.cappysoft.pl/KapiSubstitute/**
+**Aplikacja: https://app.cappysoft.pl/CappySubstitute/**
 
 Narzędzie dla nauczyciela. Raz przygotowujesz teczkę klasy, a w dniu nieobecności dopisujesz dwa zdania i masz gotową kartkę dla osoby na zastępstwie.
 
@@ -8,7 +8,7 @@ Otwórz `index.html` w przeglądarce. Nie trzeba niczego instalować ani zakład
 
 ## Co jest w środku
 
-- **Teczki klas:** plan sali (z KapiSeatPlan albo ze zdjęcia), zasady, klucze, materiały i zadania awaryjne.
+- **Teczki klas:** plan sali (z CappySeatPlan albo ze zdjęcia), zasady, klucze, materiały i zadania awaryjne.
 - **Zastępstwo dziś:** co dzisiaj, na czym skończyliśmy i zadanie awaryjne. Podgląd kartki powstaje od razu.
 - **Kartka A4:** pełna, krótka albo tylko z lekcją. Można ją wydrukować, zapisać jako PDF lub skopiować jako tekst. Bardzo długie treści trafiają w całości na drugą stronę.
 - **Zadania awaryjne:** 12 gotowych, dla każdego nauczyciela, i własne.

@@ -1,4 +1,4 @@
-/* KapiSubstitute – dane wrażliwe, wersja tekstowa i gotowe zadania; działa też w Node */
+/* CappySubstitute – dane wrażliwe, wersja tekstowa i gotowe zadania; działa też w Node */
 (function (g) {
   'use strict';
   const S = g.TEC = {};
